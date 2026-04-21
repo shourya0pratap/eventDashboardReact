@@ -1,9 +1,12 @@
-import React from 'react'
+import React from "react";
+import InputForm from "./components/ui/InputForm";
 
 const App = () => {
   return (
-    <div>App</div>
-  )
-}
+    <div>
+      <InputForm />
+    </div>
+  );
+};
 
-export default App
+export default App;
