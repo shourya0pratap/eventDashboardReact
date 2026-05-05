@@ -1,11 +1,14 @@
 import React from "react";
-import InputForm from "./components/ui/InputForm";
+import { DashboardProvider } from "./components/context/DashboardContext";
+import LayoutWrapper from "./components/ui/LayoutWrapper";
 
 const App = () => {
   return (
-    <div>
-      <InputForm />
-    </div>
+    <>
+      <DashboardProvider>
+        <LayoutWrapper />
+      </DashboardProvider>
+    </>
   );
 };
 
